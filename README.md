@@ -1,4 +1,4 @@
-Tracking SuffolkLITLab's 50-State Delegation Of Parental Rights Forms Projects
+# Tracking SuffolkLITLab's 50-State Delegation Of Parental Rights Forms Projects
 
 This repository will mostly be focused on using [this repository's issues](https://github.com/SuffolkLITLab/50StateDelegationOfParentalRights/issues) to track project progress.
 
@@ -7,6 +7,10 @@ From leaving for military service to any number of other issues, parents sometim
 [SuffolkLITLab's Document Assembly Line project](https://assemblyline.suffolklitlab.org/) hopes to make online guided forms for every State that doesn't have one already to make this process easier for parents. Here is where we currently plan to keep track of each of those projects through GitHub issues.
 
 The project is also looking to expand its new volunteer program to allow for scaling up to meet the need.
+
+## Resources
+
+* For specifically States for which we're haviing trouble locating forms, here's a ICE-issued packet from 2024 containing their guess at the forms for many, potentially all, states: https://portal.ice.gov/pdf/ParentalDelegationPOA/2024_Parental_Delegation_POA_packet.pdf. We must confirm their appropriateness using local knowledge, some of which can be found online within the wording of local organizations.
 
 <!--
 Possible ".gitignore"s to add
