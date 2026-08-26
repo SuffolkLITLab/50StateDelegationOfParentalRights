@@ -1,0 +1,5 @@
+github_token
+.code/
+tmp/
+__pycache__/
+*.py[cod]
